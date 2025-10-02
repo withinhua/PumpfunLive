@@ -27,3 +27,4 @@ export async function hasRequiredHold(owner: string, minHold: number): Promise<{
   return { ok: balance >= minHold, balance };
 }
 
+
